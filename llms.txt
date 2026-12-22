@@ -19,4 +19,5 @@
 - [Services](https://www.sinbo-machining.com/services/): 19 manufacturing services
 - [Certifications](https://www.sinbo-machining.com/about-us/certification/): certificate details
 - [Case studies](https://www.sinbo-machining.com/case/): 86 documented projects with parameters
+- [ISO 2768 tolerance calculator](https://facts.sinbo-machining.com/tolerance-calculator/): free online ISO 2768-1/2768-2 tolerance calculator with downloadable data
 - [Get a quote](https://www.sinbo-machining.com/quote): upload drawings, engineer-reviewed quote within 24 hours
