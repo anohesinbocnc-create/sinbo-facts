@@ -141,5 +141,25 @@ footer p{font-size:14.5px;color:#7a8698}
   <p>SINBO · Precision CNC Machining · Dongguan, Guangdong, China · <a href="https://www.sinbo-machining.com/">Official website</a> · <a href="https://www.sinbo-machining.com/quote">Get a quote in 24 hours</a></p>
   <p>This is a public fact sheet maintained by SINBO. All facts mirror the official website.</p>
 </footer>
+<!-- Analytics: GA4 + Matomo (与主站同一套统计;AI 爬虫不执行 JS,所以这里只计真人浏览) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XFW0C2QF1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XFW0C2QF1F');
+</script>
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  _paq.push(['setTrackerUrl', 'https://www.sinbo-machining.com/stats/matomo.php']);
+  _paq.push(['setSiteId', '1']);
+  (function() {
+    var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+    g.async = true; g.src = 'https://www.sinbo-machining.com/stats/matomo.js';
+    s.parentNode.insertBefore(g, s);
+  })();
+</script>
 </body>
 </html>
